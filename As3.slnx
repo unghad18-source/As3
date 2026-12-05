@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="As3/As3.vcxproj" Id="1da11217-154e-4921-aa88-113540063a05" />
+</Solution>
